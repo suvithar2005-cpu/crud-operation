@@ -1,0 +1,23 @@
+{
+  "Student": [
+    {
+      "id": 1,
+      "name": "Moni ",
+      "course": "Java",
+      "dept": "AIDS"
+    },
+    {
+      "id": 2,
+      "name": "Suvi",
+      "course": "Java",
+      "dept": "AIDS"
+    },
+    {
+      "id": 3,
+      "name": "Pravin",
+      "course": "Java",
+      "dept": "AIDS"
+    }
+   
+  ]
+}
